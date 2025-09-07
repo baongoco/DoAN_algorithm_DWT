@@ -1,4 +1,3 @@
-# dwt_gui.py - COMPLETE FIXED VERSION with working histogram and DWT analysis
 import sys
 import os
 import datetime
